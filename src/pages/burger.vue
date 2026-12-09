@@ -23,8 +23,8 @@ export default {
         { nome: "Coalho", preco: 2.0, quantidade: 0 },
       ],
       Cremes: [
-        { nome: "Creme de Cheddar", preco: 2.0, quantidade: 0 },
-        { nome: "Cream cheese", preco: 3.0, quantidade: 0 },
+        // { nome: "Creme de Cheddar", preco: 2.0, quantidade: 0 },
+        // { nome: "Cream cheese", preco: 3.0, quantidade: 0 },
       ],
       Carne: [
         { nome: "🟢 Carne de Sol", preco: 6.0, quantidade: 0 },
@@ -151,30 +151,7 @@ export default {
         <br />
       </div>
 
-      <div class="dotted-line">
-        <hr />
-        <span id="textDividers">Cremes</span>
-        <hr />
-      </div>
-      <div v-for="(item, index) in Burger.Cremes" :key="item">
-        <button class="botao1" @click="item.quantidade++">+</button>
-
-        <button
-          v-if="item.quantidade > 0"
-          class="botao2"
-          @click="item.quantidade--"
-        >
-          -
-        </button>
-
-        <label style="pointer-events: none" id="nomeItem" for="adicional"
-          ><span id="quantidadeDiv">{{ item.quantidade }}x</span>
-          {{ item.nome }}</label
-        >
-        <label id="preco">R$: {{ item.preco.toFixed(2) }}</label>
-        <p id="itens"></p>
-        <br />
-      </div>
+      <!-- Seção de cremes temporariamente desativada. -->
       <!---------------------------->
 
       <div class="dotted-line">
