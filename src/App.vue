@@ -1,7 +1,7 @@
 <script setup>
 // Feature flag temporária: altere para false para reexibir o sistema normal.
 const featureFlags = {
-  sistemaDesabilitado: true,
+  sistemaDesabilitado: false,
 };
 
 import Cart from "./components/cart.vue";
