@@ -1,7 +1,7 @@
 <script setup>
 // Feature flag temporária: altere para false para reexibir o sistema normal.
 const featureFlags = {
-  sistemaDesabilitado: false,
+  sistemaDesabilitado: true,
 };
 
 import Cart from "./components/cart.vue";
@@ -13,8 +13,8 @@ import Footer from "./components/footer.vue";
     <section class="system-paused__content" aria-label="Mensagem de Natal">
       <div class="system-paused__card">
         <span class="system-paused__tree" aria-hidden="true">🎄</span>
-        <h1>Feliz Natal!</h1>
-        <p>Que seu Natal seja cheio de alegria, carinho e bons momentos ao lado de quem você ama.</p>
+        <h1>Feliz Ano Novo! 🥂✨</h1>
+        <p>Que o novo ano seja repleto de conquistas, saúde, paz e momentos felizes.</p>
       </div>
       <p class="system-paused__thanks">Com carinho, Gold's Burger <span aria-hidden="true">♥</span></p>
     </section>
