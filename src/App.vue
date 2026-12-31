@@ -12,8 +12,8 @@ import Footer from "./components/footer.vue";
   <main v-if="featureFlags.sistemaDesabilitado" class="system-paused" role="status">
     <section class="system-paused__content" aria-label="Mensagem de Natal">
       <div class="system-paused__card">
-        <span class="system-paused__tree" aria-hidden="true">🎄</span>
-        <h1>Feliz Ano Novo! 🥂✨</h1>
+        <span class="system-paused__tree" aria-hidden="true">🥂✨</span>
+        <h1>Feliz Ano Novo!</h1>
         <p>Que o novo ano seja repleto de conquistas, saúde, paz e momentos felizes.</p>
       </div>
       <p class="system-paused__thanks">Com carinho, Gold's Burger <span aria-hidden="true">♥</span></p>
